@@ -1,12 +1,25 @@
-# React + Vite
+Travis – AI Virtual Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Travis is an AI-powered voice and text-based virtual assistant designed to make everyday interactions simple and seamless. It listens to user commands, understands them intelligently, and performs quick actions such as answering queries, opening websites, and responding conversationally.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🎤 Voice recognition for hands-free commands
 
-## Expanding the ESLint configuration
+💬 Text-based chat for quick interactions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🤖 AI-generated responses
+
+🌐 Can open websites and perform basic tasks
+
+⚡ Built with React + Vite for fast performance
+
+🚀 Tech Stack
+
+React
+
+Vite
+
+JavaScript
+
+Gemini API (for AI responses)
